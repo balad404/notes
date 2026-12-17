@@ -1,0 +1,7 @@
+{
+  "Only I Have An EX-Grade Summon": {
+    "dl2X": "<div class=\"playlist\" data-nosnippet><select id=\"playlistSelect\"><option selected disabled>Chapterlist:</option><optgroup></optgroup><option class=\"chapters\" ",
+    "chapter": "data-dl1=\"0+XHi7Ds2tnvqvTvg/STreLHk7DmkbLBt/HJvePwz9KflcaY\" data-dl2=\"0+3op8flp8rH1c3Z0eLwsuPf2taZh/XblOrvmuWe2uDilPOd\" data-dl3=\"ivXekvKQza6bhvPczOzZzfSFga7P17mYgeLP2riZgLad2rjJzcj7ocbiq7Dtirf9pdPYi97FjO/lrLbYpcDIi8/S1fbQhMPjuNjmkbLtlN6cjNv/jffr\" data-dl4=\"ivXekvKQza7dlfaEiO7eluDJju7fhq/JjeyFjfHDjK7Dja7OjfbEju7LhtHfgO3Dga6cgLGe1rXJ1uSb0rPP1bGa0rDmkbLM1rbP1rmF07nJ1eLI07PM1OKZ1rbPgLmb2uWTh7SZgLaTh7PM2uQ=\" data-dl5=\"gevwiunjisOJjtH1ttjwjfDD0tWHktDmstick+Dmp+zAlrLFlO3GmPb6rvKZ0Ljho8nlh9jGlQ==\" data-dl6=\"u7P7scX+gNiJjtH1ttjwjfDD0tWHktDmstick+Dmp+zAlrLFlO3GmPb60LjmkbLho8nlh9jGlQ==\" data-dl7=\"0+qf2uKZjvHGlOvPivXIzc7EjvjmkbL1q97ig/fPvcDEvcTyz8bYg+XPvdLfj+zFjN6a0rCH0rSazPvDkq7Mi+3P\"",
+    "bohin": "></option></select></div><div class=\"playlist\"><select id=\"serverSelect\"><option disabled>Serverlist:</option><optgroup></optgroup><option>Server#1</option><option>Server#2</option></select></div><div class=\"unduh\"><form id=\"pintar\" hidden><span id=\"tanya\"></span><input id=\"jawab\" type=\"number\" size=\"4\" placeholder=\". . .\"><a type=\"reset\" style=\"font-size:large\"><i class=\"fas fa-calculator\"></i></a></form></div>"
+  }
+}
