@@ -1,0 +1,7 @@
+{
+  "Sword God's Livestream": {
+    "dl2X": "<div class=\"playlist\" data-nosnippet><select id=\"playlistSelect\"><option selected disabled>Chapterlist:</option><optgroup></optgroup><option class=\"chapters\" ",
+    "chapter": "data-dl1=\"09bB2+74iOPS1MWdpczeptHCtc3Z0e7mlvLygM7Ehezdkrnk\" data-dl2=\"08/l0sKTlu7Yi8Ls0sDmkbLmrfCZhdPkpNjrq9vnkeDAkMPa\" data-dl3=\"07PgrvKZhMr8s8fdusLtstja0OKHluSYrsuSluDtt8+b0sTN\" data-dl4=\"ivXekvKQza7dlc3Z0faEiO7eluDJju7fhq/JjeyFjfHDjK7Dja7OjfbEju7LhtHfgO3Dga6cgLPI0rSa0eOe1uKe27Ga0rCbgbGT0eCF0+Cd07iY07Sc2uST1rGdgLnJ17mdh7ST0bSb0+fI0eA=\" data-dl5=\"ibbNmsfghduJj7X+i/TmkbLZ1ufQp7bZl8XNkKz6oM/jo9bJtOv1pNHGl+DfqdKblsicl874tw==\" data-dl6=\"kvCeiO3Lu8WJj7X+i/TZ1ufQp7bZl8XNkKz6oM/jo9bJtOv1rvKZpNHGl+DfqdKblsicl874tw==\" data-dl7=\"1enYgezZ0+/LjuLFj+PPzdLdjfPOvcbFhqSY17Odkd7mi/fPkfXYh+DHvbGa06ya17GEmM3Z0ejazefDjuQ=\"",
+    "bohin": "></option></select></div><div class=\"playlist\"><select id=\"serverSelect\"><option disabled>Serverlist:</option><optgroup></optgroup><option>Server#1</option><option>Server#2</option></select></div><div class=\"unduh\"><form id=\"pintar\" hidden><span id=\"tanya\"></span><input id=\"jawab\" type=\"number\" size=\"4\" placeholder=\". . .\"><a type=\"reset\" style=\"font-size:large\"><i class=\"fas fa-calculator\"></i></a></form></div>"
+  }
+}
