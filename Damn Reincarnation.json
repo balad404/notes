@@ -1,7 +1,7 @@
 {
   "Damn Reincarnation": {
-    "dl2X": "<div class=\"playlist\" data-nosnippet><select id=\"playlistSelect\"><option selected disabled>Chapterlist:</option><optgroup></optgroup><option class=\"chapters\" ",
+    "dl2X": "<div class=\"playlist\" data-nosnippet><select id=\"playlistSelect\"><option selected disabled>Chapterlist:</option><optgroup></optgroup><option class=\"chapter\" ",
     "chapter": "data-dl1=\"09nfrffrp7mZoLLyqvb+r/eZjrHZq8Pw0+XlsPjgo8DmkbLh\" data-dl2=\"08OblvjvvcLmpcDShMDmkbLFgc7kieTPjuTnr/nIhLLj19ud\" data-dl3=\"08P8gbnkprmcqOf+k/jykPDYi9CbgbeZ1NeY1cLmkbLkq+zp\" data-dl4=\"ivXekvKQza7dlfaEiO7eluDJju7fhq/JjeyFjfHDjK7Dja7OjfbEju7LhtHfgO3Dga6cgLPI0rSa0eOe1uKe27Ga0rCbrvKZgbGT0eCFgeCS0LjI07mZgbmf1uWb1uCc0LaS1rOe2rbP07XPh7g=\" data-dl5=\"ivfgt+vhu+OJoPXotM34p87ZrMLPjuPJp8TjqdvQpebysPTsj+LksujaiM/pssXOmufmkbLhgQ==\" data-dl6=\"p/DwttDrsMWJoPXotM34p87ZrMLPjuPJp8TjqdvQpebysPTsj+LksujaiM/pssXOmufmkbLhgQ==\" data-dl7=\"ku6c2rHfhfPNlbXDkLDmkbKczcWP0MDHjN74h+jEgeDYjODei+7EvbGa06ya2rCEmOjazefDjuQ=\"",
-    "bohin": "></option></select></div><div class=\"playlist\"><select id=\"serverSelect\"><option disabled>Serverlist:</option><optgroup></optgroup><option>Server#1</option><option>Server#2</option></select></div><div class=\"unduh\"><form id=\"pintar\" hidden><span id=\"tanya\"></span><input id=\"jawab\" type=\"number\" size=\"4\" placeholder=\". . .\"><a type=\"reset\" style=\"font-size:large\"><i class=\"fas fa-calculator\"></i></a></form></div>"
+    "bohin": ">Chapter 001-081</option></select></div><div class=\"playlist\"><select id=\"serverSelect\"><option disabled>Serverlist:</option><optgroup></optgroup><option>Server#1</option><option>Server#2</option></select></div><div class=\"unduh\"><form id=\"pintar\" hidden><span id=\"tanya\"></span><input id=\"jawab\" type=\"number\" size=\"4\" placeholder=\". . .\"><a type=\"reset\" style=\"font-size:large\"><i class=\"fas fa-calculator\"></i></a></form></div>"
   }
 }
